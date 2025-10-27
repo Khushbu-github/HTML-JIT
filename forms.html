@@ -7,13 +7,37 @@
 </head>
 <body>
     <form>
-  <label for="name">Name:</label>
-  <input type="text" id="name" placeholder="Enter your name"><br><br>
+    <!--<label> tag
+    Used to describe what each input is for. -->
+    <label for="name">Name:</label>
+    <input type="text" id="name" placeholder="Enter your name">
+  
+    <br><br>
+
+
+   <!-- | Type       | What it does            | Example                   |
+| ---------- | ----------------------- | ------------------------- |
+| `text`     | Normal text box         | `<input type="text">`     |
+| `password` | Hides what you type     | `<input type="password">` |
+| `email`    | Takes email input       | `<input type="email">`    |
+| `number`   | Takes numbers           | `<input type="number">`   |
+| `radio`    | Select one option       | `<input type="radio">`    |
+| `checkbox` | Select multiple options | `<input type="checkbox">` |
+| `submit`   | Submit button           | `<input type="submit">`   |
+ -->
 
   <label><input type="radio" name="gender" value="Male"> Male</label>
   <label><input type="radio" name="gender" value="Female"> Female</label><br><br>
 
   <label><input type="checkbox" name="subscribe"> Subscribe to newsletter</label><br><br>
+
+  <!-- | Tag          | Purpose                       |
+| ------------ | ----------------------------- |
+| `<textarea>` | For long text (like comments) |
+| `<select>`   | For dropdown lists            |
+| `<option>`   | Options inside a dropdown     |
+| `<button>`   | For clickable buttons         |
+ -->
 
   <textarea name="feedback" placeholder="Your feedback"></textarea><br><br>
 
